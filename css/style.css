@@ -471,13 +471,15 @@ h4 {
 /* ABOUT IMAGE */
 
 .about-image {
-        max-width: 430px;
+
+        width: 100%;
+        max-width: 420px;
         margin: auto;
         transform: translateY(-40px);
 }
 
 .about-image-frame {
-        height: 480px;
+        height: 500px;
         border: 2px solid #FCCB47;
         border-radius: 12px;
         overflow: hidden;
@@ -572,7 +574,7 @@ h4 {
         }
 
         .about-image {
-                max-width: 290px;
+                max-width: 350px;
         }
 
         .about-image-frame {
